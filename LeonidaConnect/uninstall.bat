@@ -1,11 +1,11 @@
 @echo off
 setlocal
-title Leonida Connect 1.3.0 - uninstall
+title Leonida Connect 1.4.0 - uninstall
 set "VODKA=%~dp0.."
 if not exist "%VODKA%\scripts\lib\" set "VODKA=%~dp0..\.."
 
 echo.
-echo  Leonida Connect 1.3.0 - uninstall
+echo  Leonida Connect 1.4.0 - uninstall
 echo  ---------------------------------
 echo.
 

@@ -1,4 +1,4 @@
-Leonida Connect 1.3.0
+Leonida Connect 1.4.0
 =====================
 
 Un mod de trafic de drogue pour le mode histoire de GTA VI. Achete chez des
@@ -7,6 +7,29 @@ place, fais-toi des clients, et gere la police et les gangs.
 
 F3 en jeu ouvre le menu. Le menu est en anglais.
 
+
+NOUVEAU DANS LA 1.4.0
+---------------------
+- Delivery Service remplace Dead Drop : six rangs (15 000 a 200 000 $,
+  niveaux 14 a 19). Un coursier livre une commande depuis ton stock pour
+  60 %, puis 75 %, puis 85 % de son prix ; chaque casier envoie une
+  livraison toutes les 30, 20, puis 12 minutes ; au dernier rang, la
+  commande de n'importe qui peut etre livree. Pas de stock, pas de
+  livraison. Les rangs de Dead Drop deja payes sont gardes (I et II
+  deviennent III, III devient IV).
+- Huit niveaux de fidelite des clients (il y en avait quatre), jusqu'a
+  Addicted.
+- Un client aime deux ou trois drogues et commande celles-la, jamais une
+  drogue que tu as retiree des commandes.
+- Un client garde le meme personnage d'une vente a l'autre, homme ou femme
+  selon son prenom.
+- Jusqu'a dix clients.
+- Onglet Customers : le niveau, les points et une barre de huit morceaux
+  sur chaque ligne.
+- Onglet Stash : les drogues que tu as le plus passent en premier.
+- Les vendeurs ont une couleur et une lettre sur la carte de l'onglet
+  Orders et dans l'onglet Profile.
+Mise a jour : relance install.bat, ta sauvegarde est gardee.
 
 NOUVEAU DANS LA 1.3.0
 ---------------------
@@ -27,7 +50,6 @@ NOUVEAU DANS LA 1.3.0
 - La police remarque un peu plus tes deals a chaque niveau.
 - Les acheteurs attendent au bord de la route la plus proche, plus sur un
   toit.
-Mise a jour : relance install.bat, ta sauvegarde est gardee.
 
 NOUVEAU DANS LA 1.1.0
 ---------------------
@@ -148,7 +170,7 @@ Emplacements de commande (onglet Orders) : un au depart, puis sept a
 acheter : 1 000 $, 4 000 $, 10 000 $, 25 000 $, 50 000 $, 100 000 $ et
 200 000 $. Chaque emplacement vide attend sa commande.
 
-Perks (onglet Perks) : a quoi sert l'argent. Huit perks, trois rangs chacun.
+Perks (onglet Perks) : a quoi sert l'argent. Huit perks, trois rangs chacun (six pour Delivery Service).
 Chaque rang a son prix et s'ouvre a son propre niveau : les perks les plus
 forts arrivent tard et coutent plus cher.
 
@@ -168,11 +190,21 @@ forts arrivent tard et coutent plus cher.
   Sixth Sense        une commande affiche son risque de piege (un mot, puis
                      le chiffre), puis tu evites la moitie des pieges
                      20 000 $ / 50 000 $ / 100 000 $    niveaux 12 / 15 / 18
-  Dead Drop          un bouton sur la commande d'un client (onglet Orders) :
-                     si ton stash contient toute la commande, il vient la
-                     chercher a un casier pour 75 % de son prix ; chaque
-                     casier sert un retrait toutes les 30 / 20 / 12 minutes
-                     30 000 $ / 60 000 $ / 100 000 $    niveaux 14 / 16 / 18
+  Delivery Service   (c'etait Dead Drop) un bouton sur une commande (onglet
+                     Orders) : si ton stock contient toute la commande, un
+                     coursier la livre depuis un casier pour une part de son
+                     prix ; chaque casier envoie une livraison, puis attend.
+                     Six rangs :
+                       I    commandes des clients, 60 %, 30 minutes par casier
+                       II   20 minutes par casier
+                       III  75 % du prix
+                       IV   12 minutes par casier
+                       V    85 % du prix
+                       VI   aussi les commandes des non clients
+                     15 000 / 30 000 / 50 000 / 80 000 / 125 000 /
+                     200 000 $                    niveaux 14 a 19
+                     Les rangs de Dead Drop deja payes sont gardes : I et II
+                     deviennent III, III devient IV.
 
 
 COMMANDES
@@ -194,14 +226,22 @@ COMMANDES
 CLIENTS
 -------
 La plupart des acheteurs ne commandent qu'une fois. Apres une commande
-livree en entier, un sur quatre revient comme client (8 au plus). Un client
+livree en entier, un sur quatre revient comme client (10 au plus). Un client
 a des points, de 0 a 100 : il commence a 20, une commande complete en ajoute
-10, une commande incomplete en retire 15. Les points donnent quatre niveaux
+10, une commande incomplete en retire 15. Les points donnent huit niveaux
 de fidelite, chacun plus avantageux :
   New        0 point     commande de temps en temps
-  Regular    25 points   commande plus souvent, paie 5 % de plus, commande 25 % de plus
-  Loyal      50 points   encore plus souvent, paie 10 % de plus, commande 50 % de plus
-  Hooked     75 points   le plus souvent, paie 15 % de plus, commande le double
+  Familiar   13 points   paie 2 % de plus, commande 10 % de plus
+  Regular    25 points   paie 5 % de plus, commande 25 % de plus
+  Trusted    38 points   paie 7 % de plus, commande 35 % de plus
+  Loyal      50 points   paie 10 % de plus, commande 50 % de plus
+  Devoted    63 points   paie 12 % de plus, commande 65 % de plus
+  Hooked     75 points   paie 14 % de plus, commande 80 % de plus
+  Addicted   88 points   paie 15 % de plus, commande le double
+Chaque niveau commande aussi plus souvent que le precedent. Un client aime
+deux ou trois drogues et commande celles-la, parmi celles que tu as en
+vente ; il ne demande jamais une drogue que tu as retiree des commandes. Il
+garde le meme visage d'une vente a l'autre.
 Un client attend a moins de 1,5 km de toi. Tu peux en retirer un de tes
 contacts (onglet Customers : maintiens Entree sur le bouton rouge).
 

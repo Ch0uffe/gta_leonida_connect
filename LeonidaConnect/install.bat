@@ -1,13 +1,13 @@
 @echo off
 setlocal
-title Leonida Connect 1.3.0 - install
+title Leonida Connect 1.4.0 - install
 set "SRC=%~dp0scripts"
 rem The VODKA folder: the one this zip was unpacked in, else it is asked for.
 set "VODKA=%~dp0.."
 if not exist "%VODKA%\scripts\lib\" set "VODKA=%~dp0..\.."
 
 echo.
-echo  Leonida Connect 1.3.0 - install
+echo  Leonida Connect 1.4.0 - install
 echo  -------------------------------
 echo.
 

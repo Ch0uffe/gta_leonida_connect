@@ -1,4 +1,4 @@
-Leonida Connect 1.3.0
+Leonida Connect 1.4.0
 =====================
 
 A drug-dealing mod for GTA VI story mode. Buy from sellers across Leonida,
@@ -7,6 +7,27 @@ customers, and deal with the police and the gangs that notice you.
 
 Press F3 in the game to open the menu.
 
+
+NEW IN 1.4.0
+------------
+- Delivery Service replaces Dead Drop: six ranks ($15,000 to $200,000,
+  levels 14 to 19). A runner delivers an order out of your stash for 60 %,
+  then 75 %, then 85 % of its price; each locker sends one delivery every
+  30, 20, then 12 minutes; at the last rank anybody's order can be
+  delivered. No stock, no delivery. Ranks of Dead Drop you paid for are
+  kept (I and II become III, III becomes IV).
+- Eight levels of customer loyalty (there were four), up to Addicted.
+- A customer likes two or three drugs and orders those, never a drug you
+  took off the orders.
+- A customer keeps the same character from one deal to the next, a man or
+  a woman like his name.
+- Up to ten customers.
+- Customers tab: the level, the points and a bar of eight pieces on every
+  row.
+- Stash tab: the drugs you hold most of come first.
+- Sellers have a colour and a letter on the Orders map and in the Profile
+  tab.
+Updating: run install.bat again, your save is kept.
 
 NEW IN 1.3.0
 ------------
@@ -25,7 +46,6 @@ NEW IN 1.3.0
   falls, a coin is tossed: your heat with that gang goes down, or up.
 - The police notice your deals a little more with every level.
 - Buyers wait by the nearest road, not on a roof.
-Updating: run install.bat again, your save is kept.
 
 NEW IN 1.1.0
 ------------
@@ -141,7 +161,7 @@ Order slots (Orders tab): one to start, then seven more to buy: $1,000,
 $4,000, $10,000, $25,000, $50,000, $100,000, $200,000.
 Each empty slot waits for its own next order.
 
-Perks (Perks tab): what the money is for. Eight perks, three ranks each.
+Perks (Perks tab): what the money is for. Eight perks, three ranks each (six for Delivery Service).
 Each rank has its price and opens at a level of its own: the strongest perks
 come late and cost more.
 
@@ -161,11 +181,20 @@ come late and cost more.
   Sixth Sense        an order shows its trap risk (a word, then the
                      figure), then you walk away from half of the traps
                      $20,000 / $50,000 / $100,000      levels 12 / 15 / 18
-  Dead Drop          a button on a customer's order (Orders tab): if your
-                     stash holds the whole order, he picks it up at a
-                     locker for 75 % of its price; each locker serves one
-                     pickup every 30 / 20 / 12 minutes
-                     $30,000 / $60,000 / $100,000      levels 14 / 16 / 18
+  Delivery Service   (it was Dead Drop) a button on an order (Orders tab):
+                     if your stash holds the whole order, a runner delivers
+                     it from a locker for a share of its price; each locker
+                     sends one delivery, then waits. Six ranks:
+                       I    customers' orders, 60 %, 30 minutes per locker
+                       II   20 minutes per locker
+                       III  75 % of the price
+                       IV   12 minutes per locker
+                       V    85 % of the price
+                       VI   orders of people who are not customers too
+                     $15,000 / $30,000 / $50,000 / $80,000 / $125,000 /
+                     $200,000                     levels 14 to 19
+                     Ranks of Dead Drop already paid for are kept: I and II
+                     become III, III becomes IV.
 
 
 ORDERS
@@ -186,13 +215,21 @@ ORDERS
 CUSTOMERS
 ---------
 Most buyers order once. After an order delivered in full, one in four comes
-back as a customer (eight at most). A customer has points, from 0 to 100: he
+back as a customer (ten at most). A customer has points, from 0 to 100: he
 starts at 20, a full order adds 10, an order delivered short takes 15 away.
-The points make four levels of loyalty, each one worth more:
+The points make eight levels of loyalty, each one worth more:
   New        0 points    orders now and then
-  Regular    25 points   orders more often, pays 5 % more, orders 25 % more
-  Loyal      50 points   more often still, pays 10 % more, orders 50 % more
-  Hooked     75 points   most often, pays 15 % more, orders twice as much
+  Familiar   13 points   pays 2 % more, orders 10 % more
+  Regular    25 points   pays 5 % more, orders 25 % more
+  Trusted    38 points   pays 7 % more, orders 35 % more
+  Loyal      50 points   pays 10 % more, orders 50 % more
+  Devoted    63 points   pays 12 % more, orders 65 % more
+  Hooked     75 points   pays 14 % more, orders 80 % more
+  Addicted   88 points   pays 15 % more, orders twice as much
+Each level also orders more often than the one before. A customer likes two
+or three drugs and orders those, among the ones you have for sale; he never
+asks for a drug you took off the orders. He keeps the same face from one deal
+to the next.
 A customer waits within 1.5 km of you. You can remove one from your contacts
 (Customers tab: hold Enter on the red button).
 
