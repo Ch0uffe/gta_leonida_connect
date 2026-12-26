@@ -1,0 +1,266 @@
+Leonida Connect 1.3.0
+=====================
+
+Un mod de trafic de drogue pour le mode histoire de GTA VI. Achete chez des
+vendeurs dans tout Leonida, prends des commandes dans le menu, livre sur
+place, fais-toi des clients, et gere la police et les gangs.
+
+F3 en jeu ouvre le menu. Le menu est en anglais.
+
+
+NOUVEAU DANS LA 1.3.0
+---------------------
+- Onglet Orders : une carte des routes avec un repere numerote par commande,
+  ta position et le trajet vers la commande selectionnee. Chaque carte
+  affiche son prix, le profit et le total ; la liste defile aux fleches.
+- Huit emplacements de commande (il y en avait cinq) : 50 000 $, 100 000 $
+  et 200 000 $ pour les trois derniers.
+- Onglet Stash : le graphique et les anneaux montrent ce que tu portes ; un
+  selecteur (Haut depuis la premiere rangee de cartes) montre le stash.
+- Manette : RB + croix bas ouvre et ferme le menu, et les indications a
+  l'ecran nomment les boutons de ce que tu as utilise en dernier.
+- Les embuscades de gang sont une traque : des gangsters des deux cotes, de
+  4 a 12 selon ton heat chez ce gang (6 a partir de 40, 8 a partir de 80,
+  12 a 100). Ils ne te laissent pas fuir, la seule issue est de tous les
+  tuer. Quand le dernier tombe, pile ou face : ton heat chez ce gang baisse,
+  ou monte.
+- La police remarque un peu plus tes deals a chaque niveau.
+- Les acheteurs attendent au bord de la route la plus proche, plus sur un
+  toit.
+Mise a jour : relance install.bat, ta sauvegarde est gardee.
+
+NOUVEAU DANS LA 1.1.0
+---------------------
+- Vingt niveaux de dealer, drogues et vendeurs qui arrivent avec les niveaux.
+- Un onglet Perks : huit perks en trois rangs.
+- Fidelite des clients, commandes GANG TURF, postes de police qui
+  surveillent leurs alentours, trajets plus courts.
+Mise a jour depuis la 1.0.0 : ton niveau est recalcule d'apres tes gains,
+sur la nouvelle echelle de vingt. Les vendeurs deja payes restent ouverts.
+Une drogue au-dessus de ton nouveau niveau est verrouillee jusqu'a ce que tu
+l'atteignes ; ce que tu en possedes deja reste a toi et se vend.
+
+
+PREREQUIS
+---------
+- GTA VI 1.0.2.1 sur PC, lance avec VODKA et son extension de scripts VISE.
+Rien d'autre a telecharger : le plugin dont le mod a besoin, drug-inv.asi
+(de sylvester, tire de son mod Vice Hustling), est dans ce zip et
+install.bat le place dans VODKA\plugins. Le mod s'en sert pour prendre
+l'argent de tes poches ou de BuckMe, envoyer tes gains vers BuckMe et poser
+les casiers dans le monde. Si tu as Vice Hustling, ton drug-inv.asi est
+garde tel quel (le mod a ete essaye avec la version 0.59.0).
+
+Le mod a ete construit et essaye sur une seule installation.
+
+
+INSTALLATION
+------------
+1. Decompresse tout le zip dans ton dossier VODKA (VODKA\LeonidaConnect).
+2. Ferme le jeu. Lance install.bat (il est en anglais).
+   - Si le zip est ailleurs, il demande le chemin du dossier VODKA.
+   - Si le mod Perpetuity est installe, il propose de le mettre de cote :
+     lui aussi s'ouvre avec F3.
+3. Lance le jeu. Une fois en jeu libre, appuie sur F3.
+
+Pour retirer le mod : uninstall.bat. Ta sauvegarde est gardee
+(VODKA\scripts\.data\leonida_connect.json), et drug-inv.asi aussi, car
+Vice Hustling s'en sert peut-etre : supprime VODKA\plugins\drug-inv.asi a
+la main si tu n'as pas ce mod.
+
+
+TOUCHES
+-------
+                         clavier          manette
+  Ouvrir ou fermer       F3               RB + croix bas
+  Onglet precedent / suivant  Q / E       LB / RB
+  Se deplacer            Fleches          Croix
+  Choisir                Entree           A
+  Revenir                Retour arriere   B
+  Chez un vendeur, un acheteur ou a un casier (BUY, SELL, STASH) : l'invite
+  du jeu lui-meme.
+Les indications a l'ecran nomment les touches ou les boutons, selon ce que
+tu as utilise en dernier.
+
+
+COMMENT ON JOUE
+---------------
+1. Acheter. Kurt Cobain, a Key Lento, te vend des le depart. Va le voir
+   (onglet Profile, "Set GPS"), F, choisis une drogue et une quantite. Tu
+   paies environ la moitie du prix du marche : argent de poche, LC wallet
+   ou BuckMe.
+2. Prendre une commande. L'onglet Orders liste les acheteurs : ce qu'ils
+   veulent, combien, a quelle part du prix du marche, a quelle distance.
+   "Mark on map" met l'acheteur sur ta carte ; tu peux en marquer plusieurs.
+3. Livrer. Va au repere, F sur l'acheteur. L'argent arrive dans le LC
+   wallet (onglet Profile), d'ou tu peux l'envoyer vers BuckMe.
+4. Grandir. L'argent des deals fait monter ton niveau, qui apporte de
+   nouvelles drogues et de nouveaux vendeurs ; le wallet (puis BuckMe
+   s'il manque) paie les casiers, les emplacements de commande et les perks.
+
+Ce que tu portes est perdu si tu meurs.
+
+
+A DEBLOQUER
+-----------
+Niveaux. Vingt, gagnes avec l'argent que rapportent tes deals. Chacun fait
+payer les acheteurs 1 % de plus, grossit les commandes et rend plus
+frequentes les drogues cheres et les grosses commandes. Les drogues et les
+vendeurs arrivent avec les niveaux : rien a payer pour eux.
+   1 Corner Boy     0 $          Vape Oil, Purple Drank
+   2 Lookout        500 $
+   3 Runner         1 200 $
+   4 Street Dealer  2 200 $      Weed
+   5 Hustler        3 500 $      Shrooms
+   6 Pusher         5 500 $      Joe Exotic (vendeur)
+   7 Dealer         8 000 $
+   8 Trapper        12 000 $     Acid
+   9 Supplier       17 000 $     Anabolics
+  10 Plug           25 000 $
+  11 Distributor    35 000 $     DJ Khaled (vendeur)
+  12 Trafficker     50 000 $     Percocets
+  13 Lieutenant     70 000 $     Crystal
+  14 Underboss      100 000 $    Pablo (vendeur)
+  15 Shot Caller    140 000 $    Ecstasy
+  16 Boss           200 000 $
+  17 Baron          300 000 $    Cocaine
+  18 Drug Lord      450 000 $
+  19 Cartel Boss    700 000 $
+  20 Kingpin        1 000 000 $
+
+Vendeurs (onglet Profile)
+  Kurt Cobain   niveau 1    Key Lento      Vape Oil, Purple Drank, Weed, Shrooms, Acid
+  Joe Exotic    niveau 6    Kelly County   Weed, Shrooms, Acid, Anabolics, Percocets
+  DJ Khaled     niveau 11   La Perle       Weed, Acid, Anabolics, Percocets, Crystal
+  Pablo         niveau 14   Ocean Beach    Percocets, Crystal, Ecstasy, Cocaine
+  Joe Exotic est 10 % moins cher que Kurt sur leurs drogues communes, et
+  DJ Khaled 10 % moins cher que Joe Exotic.
+
+Casiers (onglet Profile) : la ou est ton stash. Un seul stash, partage par
+tous ; chaque casier ajoute de la place pour chaque drogue. F a un casier
+pour deposer ou retirer.
+  Ill-Eagle Fireworks      gratuit    Key Lento       250 g
+  Pearl House Hair Salon   3 000 $    Port Gellhorn   500 g
+  La Reina Lavanderia      10 000 $   Crosstown       1 kg
+  Atlantic Court Garage    25 000 $   Ocean Beach     2 kg
+
+Emplacements de commande (onglet Orders) : un au depart, puis sept a
+acheter : 1 000 $, 4 000 $, 10 000 $, 25 000 $, 50 000 $, 100 000 $ et
+200 000 $. Chaque emplacement vide attend sa commande.
+
+Perks (onglet Perks) : a quoi sert l'argent. Huit perks, trois rangs chacun.
+Chaque rang a son prix et s'ouvre a son propre niveau : les perks les plus
+forts arrivent tard et coutent plus cher.
+
+  Word of Mouth      les commandes arrivent 15 / 30 / 45 % plus vite
+                     5 000 $ / 10 000 $ / 20 000 $      niveaux 3 / 7 / 12
+  Close to Home      les nouvelles commandes sont 15 / 30 / 45 % plus pres
+                     5 000 $ / 10 000 $ / 20 000 $      niveaux 4 / 9 / 14
+  Police Radar       une commande affiche la surveillance de sa zone (un
+                     mot, puis la chance), puis 30 % de deals vus en moins
+                     20 000 $ / 50 000 $ / 100 000 $    niveaux 9 / 13 / 17
+  Hidden Pockets     a ta mort tu gardes 25 / 50 / 75 % de ce que tu portes
+                     5 000 $ / 25 000 $ / 100 000 $     niveaux 6 / 11 / 16
+  Street Diplomacy   20 / 40 / 60 % de heat en moins par deal sur un territoire
+                     5 000 $ / 25 000 $ / 100 000 $     niveaux 8 / 12 / 16
+  Smooth Talker      les acheteurs paient 3 / 6 / 10 % de plus
+                     10 000 $ / 30 000 $ / 60 000 $     niveaux 10 / 14 / 18
+  Sixth Sense        une commande affiche son risque de piege (un mot, puis
+                     le chiffre), puis tu evites la moitie des pieges
+                     20 000 $ / 50 000 $ / 100 000 $    niveaux 12 / 15 / 18
+  Dead Drop          un bouton sur la commande d'un client (onglet Orders) :
+                     si ton stash contient toute la commande, il vient la
+                     chercher a un casier pour 75 % de son prix ; chaque
+                     casier sert un retrait toutes les 30 / 20 / 12 minutes
+                     30 000 $ / 60 000 $ / 100 000 $    niveaux 14 / 16 / 18
+
+
+COMMANDES
+---------
+- Les acheteurs ne demandent que des drogues que tu peux obtenir : ouvertes
+  a ton niveau, et vendues par un vendeur qui te vend.
+- Dans l'onglet Stash, "For sale" dit quelles drogues tu vends. En vendre
+  peu, ou seulement des cheres, allonge l'attente.
+- Une part du prix du marche de 125 % ou plus est rare : elle est en jaune.
+- Aucune commande a plus de 5 km a vol d'oiseau, 4 km a partir du niveau 8.
+  Un client attend a moins de 1,5 km de toi.
+- Livrer moins que demande vend quand meme ce que tu as.
+- Commandes GANG TURF : de temps en temps, un acheteur de passage attend sur
+  le territoire d'un gang dont un lieu est proche de toi. Il est pres et
+  paie 125 a 150 % du prix du marche, mais le deal fait beaucoup monter ton
+  heat chez ce gang.
+
+
+CLIENTS
+-------
+La plupart des acheteurs ne commandent qu'une fois. Apres une commande
+livree en entier, un sur quatre revient comme client (8 au plus). Un client
+a des points, de 0 a 100 : il commence a 20, une commande complete en ajoute
+10, une commande incomplete en retire 15. Les points donnent quatre niveaux
+de fidelite, chacun plus avantageux :
+  New        0 point     commande de temps en temps
+  Regular    25 points   commande plus souvent, paie 5 % de plus, commande 25 % de plus
+  Loyal      50 points   encore plus souvent, paie 10 % de plus, commande 50 % de plus
+  Hooked     75 points   le plus souvent, paie 15 % de plus, commande le double
+Un client attend a moins de 1,5 km de toi. Tu peux en retirer un de tes
+contacts (onglet Customers : maintiens Entree sur le bouton rouge).
+
+A 0 point un client part, et il ne laisse pas passer : quelques minutes
+plus tard il revient avec des amis armes.
+
+
+ENNUIS
+------
+Police. Un deal avec un acheteur de passage peut etre vu. Jamais avec un client.
+Les chances ci-dessous sont doublees a moins de 700 m d'un poste de police,
+un quart plus hautes a moins de 1,5 km, et un quart plus basses ailleurs.
+  La chance monte a chaque niveau : 4 % des deals au niveau 1, 18 % au
+  niveau 20.
+  Niveaux 1 a 7     2 etoiles   2 agents pres de toi
+  Niveaux 8 a 20    3 etoiles   4 agents
+
+Gangs. Un deal a moins de 700 m d'un lieu de gang se fait sur son
+territoire et monte ton heat chez lui (il redescend d'un point toutes les
+deux minutes). Le detail d'une commande indique le territoire et ton heat.
+
+Embuscade. Un deal avec un acheteur de passage peut etre un piege : 2 %
+partout, jusqu'a 47 % sur le territoire d'un gang ou ton heat est a 100. Il
+n'y a pas d'acheteur.
+- Hors territoire : trois ou quatre braqueurs armes.
+- Sur le territoire d'un gang : six de ses hommes, trois a ta gauche et
+  trois a ta droite, et ses membres presents dans la rue se joignent a eux.
+  Ils te traquent : si tu fuis, ils te rattrapent. La seule issue est de
+  tous les tuer. Ensuite, pile ou face : le gang lache l'affaire (ton heat
+  baisse de 30) ou veut sa revanche (il monte de 20).
+
+
+LIMITES CONNUES
+---------------
+- Agresseurs et policiers portent la seule dotation d'armes connue pour
+  cette version du jeu (l'arme de service d'un policier).
+- L'apparence des vendeurs et des acheteurs est tiree par le jeu a partir
+  d'un modele : elle peut changer d'une visite a l'autre.
+- Une limite de polices dans VISE peut faire afficher un texte dans une
+  taille voisine.
+
+
+CREDITS
+-------
+- Plugin drug-inv.asi (inclus sans modification, version 0.59.0) et numeros
+  des objets de drogue du jeu : le mod Vice Hustling, de sylvester,
+  CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Voir
+  plugins\drug-inv-LICENSE.txt. Leonida Connect est gratuit et doit le
+  rester.
+- Lieux et positions : GTA VI Landmarks Data, gtadb.org et ses
+  contributeurs, CC BY 4.0 (https://map.gtadb.org).
+- Trace des cotes de la carte de l'onglet Orders : tire du catalogue du mod
+  Perpetuity de wShimp.
+- Routes de la carte de l'onglet Orders : tirees des donnees de rues de
+  Leonida Map de ShikoMT (https://github.com/ShikoMT/leonida-map-gtavi).
+- Police de caracteres : Montserrat, SIL Open Font License
+  (scripts\LCFonts\OFL.txt).
+- Bibliotheques de scripts de VODKA / VISE (npc_director, prompt_helpers,
+  world_nav, ui_kit).
+
+Mod de fan, sans lien avec Rockstar Games ni Take-Two. Les noms des
+vendeurs sont une blague : aucune personne reelle n'y est associee.
